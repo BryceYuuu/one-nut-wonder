@@ -15,6 +15,52 @@
   手机扫码或电脑点击，无需登录。
 </p>
 
+## 游戏截图 · Screenshots
+
+左右滑动浏览，点击查看大图。
+
+<pre><a href="docs/screenshots/start.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/start.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/start.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/start.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/start.jpg"><img
+  src="docs/screenshots/start.jpg" width="184" alt="天使轮与地狱路演难度选择"></picture></a> <a href="docs/screenshots/uppercut.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/uppercut.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/uppercut.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/uppercut.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/uppercut.jpg"><img
+  src="docs/screenshots/uppercut.jpg" width="184" alt="连续三次完美命中，触发巨蚁重拳"></picture></a> <a href="docs/screenshots/sunset.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/sunset.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/sunset.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/sunset.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/sunset.jpg"><img
+  src="docs/screenshots/sunset.jpg" width="184" alt="落日云海中飞过的蚂蚁飞机"></picture></a> <a href="docs/screenshots/orbit.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/orbit.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/orbit.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/orbit.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/orbit.jpg"><img
+  src="docs/screenshots/orbit.jpg" width="184" alt="近地轨道上的宇航蚁和金币雨"></picture></a> <a href="docs/screenshots/revive.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/revive.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/revive.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/revive.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/revive.jpg"><img
+  src="docs/screenshots/revive.jpg" width="184" alt="保留拳数的免费复活机会"></picture></a> <a href="docs/screenshots/black-hole.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/black-hole.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/black-hole.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/black-hole.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/black-hole.jpg"><img
+  src="docs/screenshots/black-hole.jpg" width="184" alt="黑洞边缘的 88 连击"></picture></a> <a href="docs/screenshots/stickers.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/stickers.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/stickers.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/stickers.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/stickers.jpg"><img
+  src="docs/screenshots/stickers.jpg" width="184" alt="蚁厂贴纸册和隐藏成就"></picture></a> <a href="docs/screenshots/ipo.jpg"><picture><source
+  media="(max-width: 371px)" width="70" srcset="docs/screenshots/ipo.jpg"><source
+  media="(max-width: 460px)" width="87" srcset="docs/screenshots/ipo.jpg"><source
+  media="(max-width: 590px), (min-width: 768px) and (max-width: 855px)" width="114" srcset="docs/screenshots/ipo.jpg"><source
+  media="(max-width: 688px), (min-width: 768px) and (max-width: 1070px)" width="146" srcset="docs/screenshots/ipo.jpg"><img
+  src="docs/screenshots/ipo.jpg" width="184" alt="第 500 拳，纳斯达克黄金上市"></picture></a></pre>
+
 ## 怎么打
 
 | 想做什么 | 操作 |
